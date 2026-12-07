@@ -1,0 +1,30 @@
+                                                   The Jenner System                17:14 Monday, December 7, 2026     1
+
+                                                 Age                AgeAt
+ Obs    Status    DeathCause                   CHDdiag    Sex       Start    Height    Weight    Diastolic    Systolic
+
+   1    Alive                                      .      Female      42      62.5       140         78          124
+   2    Dead      Coronary Heart Disease          57      Male        40      68.0       185         88          148
+   3    Alive                                      .      Male        45      70.0       175         82          134
+   4    Dead      Cancer                           .      Female      52      64.0       155         84          140
+   5    Alive                                      .      Male        38      71.5       195         76          128
+   6    Dead      Coronary Heart Disease          62      Male        48      69.0       200         92          156
+   7    Alive                                      .      Female      35      63.0       130         72          118
+   8    Dead      Cerebral Vascular Disease        .      Male        55      67.5       190         96          162
+   9    Alive                                      .      Male        41      72.0       180         80          130
+  10    Dead      Coronary Heart Disease          52      Female      46      61.0       165         90          150
+
+                          AgeAt                   Chol_          BP_      Weight_
+ Obs    MRW    Smoking    Death    Cholesterol    Status        Status    Status        Smoking_Status
+
+   1    115        0         .         210        Desirable     Normal    Normal        Non-smoker
+   2    128       25        72         285        High          High      Overweight    Heavy (16-25)
+   3    120        0         .         225        Desirable     Normal    Normal        Non-smoker
+   4    122       15        68         245        Borderline    High      Overweight    Moderate (6-15)
+   5    118        5         .         198        Desirable     Normal    Overweight    Light (1-5)
+   6    135       30        70         310        High          High      Overweight    Heavy (16-25)
+   7    108        0         .         195        Desirable     Normal    Normal        Non-smoker
+   8    132       20        74         275        High          High      Overweight    Heavy (16-25)
+   9    116        0         .         215        Desirable     Normal    Normal        Non-smoker
+  10    130       10        65         260        High          High      Overweight    Moderate (6-15)
+

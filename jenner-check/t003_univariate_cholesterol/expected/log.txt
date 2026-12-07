@@ -1,0 +1,15 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          ODS GRAPHICS ON;
+NOTE: ODS Graphics is ON (format=SVG).
+4          TITLE "Histogram and Probability plot for Cholesterol";
+5          PROC UNIVARIATE DATA =SASHELP.Heart PLOT NORMAL;
+6          	CLASS WEIGHT_STATUS;
+7          	VAR CHOLESTEROL;
+8          	HISTOGRAM CHOLESTEROL;
+9          	INSET SKEWNESS KURTOSIS;
+10         	PROBPLOT CHOLESTEROL;
+11         	INSET SKEWNESS KURTOSIS;
+12         RUN;
+NOTE: PROC UNIVARIATE
