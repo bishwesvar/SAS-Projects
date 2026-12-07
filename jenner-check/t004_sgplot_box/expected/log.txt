@@ -1,0 +1,10 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          TITLE "BOX and WIsker Plot for Colesterol";
+4          PROC SGPLOT DATA= SASHELP.HEART;
+5          VBOX CHOLESTEROL / CATEGORY = WEIGHT_STATUS;
+6          RUN;
+NOTE: PROC SGPLOT data=SASHELP.HEART
+
+NOTE: Listing image output written to ./ods_output/sgplot.svg.

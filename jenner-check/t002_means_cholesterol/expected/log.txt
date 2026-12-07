@@ -1,0 +1,11 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Lets try another analysis   */
+4          TITLE "Descriptive statistics on Cholesterol  ";
+5          PROC MEANS DATA=sashelp.heart N MEAN STDERR P5 P95 CLM;
+6          CLASS WEIGHT_STATUS SEX;
+7          VAR CHOLESTEROL ;
+8          RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

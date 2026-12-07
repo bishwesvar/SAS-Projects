@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sgplot_box",
+  "source_file": "SAS Projects/Project1.sas",
+  "source_blob_sha": "047f33b9f458299f2c1ddc47b2f6ceefdda16cb6",
+  "source_commit": "5a51ee779aa0f0d8913478a39c999ede1f84bf73",
+  "notes": "PROC SGPLOT box plot of cholesterol by weight status, unmodified."
+}

@@ -1,0 +1,12 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          PROC PRINT DATA=sashelp.heart(OBS=10);
+4          RUN;
+NOTE: PROC PRINT data=SASHELP.HEART
+
+
+NOTE: There were 10 observations read from the data set SASHELP.HEART.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

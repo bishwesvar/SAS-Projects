@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-07T17:14:35.346731Z",
+  "_captured_run_id": "r_a29d3a7bbd154dd68b1a556b1c07edd9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: ODS Graphics is ON (format=SVG).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

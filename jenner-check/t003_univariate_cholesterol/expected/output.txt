@@ -1,0 +1,146 @@
+                                     Histogram and Probability plot for Cholesterol                                    1
+                                                                                    17:14 Monday, December 7, 2026
+
+                        Weight status=Normal
+
+                                                The UNIVARIATE Procedure
+                                      Variable:  Cholesterol  (Serum cholesterol)
+
+                                                        Moments
+
+                            N                          27    Sum Weights                 27
+                            Mean               213.296296    Sum Observations          5759
+                            Std Deviation      17.9246603    Variance            321.293447
+                            Skewness           0.48078278    Kurtosis            -0.0688469
+                            Uncorrected SS        1236727    Corrected SS        8353.62963
+                            Coeff Variation    8.40364349    Std Error Mean      3.44960249
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     213.2963     Std Deviation           17.92466
+                                 Median   215.0000     Variance               321.29345
+                                 Mode     210.0000     Range                   70.00000
+                                                       Interquartile Range     26.00000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  61.83214    Pr > |t|    <.0001
+                                    Sign           M      13.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       189    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.968399    Pr < W       0.5601
+                              Kolmogorov-Smirnov    D     0.071713    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.030049    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.241872    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         255
+                                                99%              255
+                                                95%              248
+                                                90%              240
+                                                75% Q3           224
+                                                50% Median       215
+                                                25% Q1           198
+                                                10%              190
+                                                5%               188
+                                                1%               185
+                                                0% Min           185
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              185        18       228        16
+                                              188         8       232         9
+                                              190        25       240         6
+                                              192        13       248        17
+                                              195         3       255        26
+
+
+                        Weight status=Overweight
+
+                                                The UNIVARIATE Procedure
+                                      Variable:  Cholesterol  (Serum cholesterol)
+
+                                                        Moments
+
+                            N                          23    Sum Weights                 23
+                            Mean               265.608696    Sum Observations          6109
+                            Std Deviation      31.7972828    Variance            1011.06719
+                            Skewness           -0.7131781    Kurtosis             -0.261925
+                            Uncorrected SS        1644847    Corrected SS        22243.4783
+                            Coeff Variation    11.9714766    Std Error Mean      6.63019179
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     265.6087     Std Deviation           31.79728
+                                 Median   270.0000     Variance                    1011
+                                 Mode     208.0000     Range                  112.00000
+                                                       Interquartile Range     47.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  40.06048    Pr > |t|    <.0001
+                                    Sign           M      11.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       138    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.936111    Pr < W       0.1482
+                              Kolmogorov-Smirnov    D     0.109363    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.061391    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.463356    Pr > A-Sq    0.2385
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         310
+                                                99%              310
+                                                95%              305
+                                                90%              300
+                                                75% Q3           292
+                                                50% Median       270
+                                                25% Q1           245
+                                                10%              208
+                                                5%               208
+                                                1%               198
+                                                0% Min           198
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              198         3       295         7
+                                              208        22       296        23
+                                              208         9       300        13
+                                              235        12       305        16
+                                              242        17       310         4
+
